@@ -1,0 +1,14 @@
+app_name: aqt
+timezone: Asia/Shanghai
+use_trading_calendar: false
+
+database_url: "sqlite:///data/aqt.db"
+
+default_provider: "stub"
+tushare_token: null
+
+retry_max_attempts: 3
+retry_backoff_seconds: 1.0
+chunk_max_points: 5000
+
+log_level: INFO

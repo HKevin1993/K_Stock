@@ -1,0 +1,21 @@
+version: 1
+disable_existing_loggers: false
+formatters:
+  rich:
+    format: "%(asctime)s | %(levelname)-8s | %(name)s:%(funcName)s:%(lineno)d | %(message)s"
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: INFO
+    formatter: rich
+  file:
+    class: logging.handlers.RotatingFileHandler
+    level: DEBUG
+    formatter: rich
+    filename: aqt.log
+    maxBytes: 5242880
+    backupCount: 3
+    encoding: utf-8
+root:
+  level: INFO
+  handlers: [console, file]
